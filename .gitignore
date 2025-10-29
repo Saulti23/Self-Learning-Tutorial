@@ -15,7 +15,7 @@ build/
 
 # Jupyter
 .ipynb_checkpoints/
-*.ipynb
+
 
 # Kaggle credentials (contains API token)
 kaggle.json
